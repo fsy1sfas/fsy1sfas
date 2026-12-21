@@ -1,6 +1,6 @@
-[![有座吗ovo · Windows 工具、游戏开发和编程实验](assets/harbor.png)](https://space.bilibili.com/1155663824)
+[![有座吗ovo · Windows 工具、游戏开发和编程实验](assets/harbor.png)](https://fsy1sfas.github.io/fsy1sfas/)
 
-我做一些自己用得上的小工具。这里可以直接试用、下载，也可以去 [B 站看实测](https://space.bilibili.com/1155663824)。
+**[打开作品页 · 试用和下载](https://fsy1sfas.github.io/fsy1sfas/)**　·　[B 站看实测](https://space.bilibili.com/1155663824)　·　[编程实验](#写个小实验)
 
 ## 录屏时，镜头能跟着鼠标走吗？
 
