@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#0c1423">
+<title>有座吗ovo · Windows 小工具和编程实验</title>
+<meta name="description" content="试用 FrameMint 动画对齐工具和 GlobeFlow 地球仪，下载 DogSC Windows 非官方移植版、帧前和 PrismCpp，观看实测与编程实验。">
+<meta property="og:title" content="有座吗ovo · 工具与实验">
+<meta property="og:description" content="让镜头跟着点击走，给动画对齐脚步，或者转一转地球。">
+<meta property="og:image" content="https://fsy1sfas.github.io/fsy1sfas/harbor.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><a class="brand" href="./"><img src="icon.svg" width="35" height="35" alt="">有座吗<span>ovo</span></a>
+<nav aria-label="站点导航"><a href="#apps">工具</a><a href="#lab">实验</a><a href="https://github.com/fsy1sfas">GitHub ↗</a><a href="https://space.bilibili.com/1155663824">B 站 ↗</a></nav></header>
+<main>
+<h1><img class="mast" src="harbor.png" alt="有座吗ovo · Windows 工具、游戏开发、编程实验" width="1600" height="400"></h1>
+<section aria-labelledby="recorder" class="feature">
+<div class="motion">
+<video controls muted playsinline loop preload="metadata" poster="lighthouse.jpg" width="960" height="540" aria-label="录屏演示，先关闭后开启自动运镜，对比选择右上角星夜时的画面"><source src="zoom.mp4" type="video/mp4"></video>
+<div class="caption"><span>00:13　/　Beta 1 演示</span><a href="https://www.bilibili.com/video/BV13JUWztEiQ/">看完整实测 ↗</a></div>
+</div>
+<div class="pitch"><small>DogSC Windows　/　Beta 2</small>
+<h2 id="recorder">鼠标点到哪，<br>镜头就跟到哪。</h2>
+<p>录教程时，先专心完成操作。录完再调整镜头的远近和时机，剪掉停顿，添加字幕，导出 MP4。</p>
+<div class="actions"><a class="primary" href="https://github.com/fsy1sfas/DogSC-Windows/releases/download/windows-0.1.0-beta.2/DogSC-Windows-0.1.0-beta.2-x64.zip">下载 Windows 版 ↓</a><a href="https://github.com/fsy1sfas/DogSC-Windows">使用说明 ↗</a></div>
+<p class="note">神烦老狗 <a href="https://github.com/laogou717/dogsc">DogSC</a> 的非官方移植。适用 Windows 10 22H2 / 11 x64。测试包未签名，请先核对<a href="https://github.com/fsy1sfas/DogSC-Windows/releases">来源和校验文件</a>。</p>
+</div></section>
+<section id="apps" aria-labelledby="appsTitle"><div class="divider"><h2 id="appsTitle">浏览器里就能用</h2><small>01 / Web</small></div>
+<div class="grid">
+<article><a class="shot" href="https://fsy1sfas.github.io/FrameMint/"><img src="sprites.png" width="1280" height="720" loading="lazy" alt="FrameMint 对齐动画帧的工作区"></a>
+<h3>FrameMint <span>动画帧对齐</span></h3><p>角色走路时一高一低？选中切好的 PNG，把每帧的脚底对到同一条线上。图片留在你的设备上。</p>
+<div class="links"><a href="https://fsy1sfas.github.io/FrameMint/">试试对齐 ↗</a><a href="https://fsy1sfas.github.io/FrameMint/slicer.html">切分精灵图</a><a href="https://github.com/fsy1sfas/FrameMint">源码</a></div></article>
+<article><a class="shot" href="https://fsy1sfas.github.io/GlobeFlow/"><img src="globe.png" width="1304" height="830" loading="lazy" alt="GlobeFlow 显示非洲和欧洲的地球视角"></a>
+<h3>GlobeFlow <span>三维地球仪</span></h3><p>从全球视角飞到北京，再搜 Tokyo。使用 NASA 2004 年合成底图，也能按经纬度定位。<a href="https://github.com/fsy1sfas/GlobeFlow#许可与致谢">影像来源</a></p>
+<div class="links"><a href="https://fsy1sfas.github.io/GlobeFlow/">转一转地球 ↗</a><a href="https://github.com/fsy1sfas/GlobeFlow/releases/latest">离线版</a><a href="https://github.com/fsy1sfas/GlobeFlow">源码</a></div></article>
+</div></section>
+<section aria-labelledby="winTitle"><div class="divider"><h2 id="winTitle">桌面上的小帮手</h2><small>02 / Windows</small></div>
+<div class="grid"><article><a class="shot" href="https://github.com/fsy1sfas/PrismCpp"><img loading="lazy" src="cpp.png" width="1480" height="910" alt="PrismCpp 编辑器内打开的 welcome.cpp"></a>
+<h3>PrismCpp <span>C++ 练习编辑器</span></h3><p>打开欢迎示例，按 F5 编译运行。遇到编译错误，点诊断信息回到出错的那一行。AI 辅助可选。</p>
+<div class="links"><a href="https://github.com/fsy1sfas/PrismCpp/releases/latest">下载安装包 ↓</a><a href="https://github.com/fsy1sfas/PrismCpp">使用说明</a></div></article>
+<article><a class="shot" href="https://www.bilibili.com/video/BV1nBUHzqE8M/"><img loading="lazy" src="memory.png" width="1260" height="820" alt="帧前对浏览器工作集做的 30 秒测量"></a>
+<h3>帧前 <span>FramePrep 内存助手</span></h3><p>选中暂时不用的应用，观察整理后的 30 秒。进程占用降了多少，系统可用内存又增加了多少？</p>
+<div class="links"><a href="https://github.com/fsy1sfas/FramePrep/releases/latest">下载帧前 ↓</a><a href="https://www.bilibili.com/video/BV1nBUHzqE8M/">看实测</a><a href="https://github.com/fsy1sfas/FramePrep">源码</a></div></article></div>
+</section>
+<section id="lab" aria-labelledby="labTitle"><div class="divider"><h2 id="labTitle">编程实验</h2><small>03 / Python</small></div>
+<a class="rain" href="https://www.bilibili.com/video/BV1bTUfzpEfM/"><div><small>雨巷站　·　强化学习实验</small><h3>小狗不在了，它还会去车站吗？</h3><p>直走 6 格就能到家，绕去接小狗却要走 12 格。看一段程序如何改变回家的路线。</p></div><strong>去 B 站看　01:20 ↗</strong></a></section>
+</main>
+<footer><span>有座吗ovo　/　fsy1sfas</span><a href="https://github.com/fsy1sfas">GitHub ↗</a><a href="https://space.bilibili.com/1155663824">哔哩哔哩 ↗</a></footer>
+</body></html>
