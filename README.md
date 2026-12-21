@@ -20,7 +20,7 @@
 ## 还有两个 Windows 工具
 
 - **[PrismCpp](https://github.com/fsy1sfas/PrismCpp)**　写 C++ 练习题，按 F5 编译运行，点报错跳到对应行。[下载安装包](https://github.com/fsy1sfas/PrismCpp/releases/latest)
-- **[帧前 FramePrep](https://github.com/fsy1sfas/FramePrep)**　选中闲置应用，观察工作集和整机可用内存的变化。[下载](https://github.com/fsy1sfas/FramePrep/releases/latest) · [看 19 秒实测](https://www.bilibili.com/video/BV1nBUHzqE8M/)
+- **[帧前 FramePrep](https://github.com/fsy1sfas/FramePrep)**　选中闲置应用，观察工作集和整机可用内存的变化。[下载](https://github.com/fsy1sfas/FramePrep/releases/latest) · [看 Edge 实测](https://www.bilibili.com/video/BV1nBUHzqE8M/)
 
 ## 写个小实验
 
